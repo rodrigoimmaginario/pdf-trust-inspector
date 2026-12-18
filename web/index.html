@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR" data-mode="browser">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self' blob: data:; frame-src 'self' about:; base-uri 'none'; form-action 'none'">
+<title>PDF Trust Inspector · Proposta comercial A</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./app.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<header><b>PDF Trust Inspector</b><span id="mode">Demonstração no navegador</span></header>
+<main>
+  <div id="page"><canvas aria-label="Proposta comercial A, com mensalidade de R$ 10.000 e migração por R$ 40.000."></canvas><div id="mark" hidden></div></div>
+  <aside>
+    <h1>Há texto que não aparece na página?</h1>
+    <button id="first" disabled>Versão 1</button> <button id="second" disabled>Versão 2</button>
+    <p id="info">Carregando… Se a página não abrir, use um navegador atualizado com JavaScript.</p>
+    <button id="inspect" disabled><i id="busy" hidden></i><span>Inspecionar PDF</span></button>
+    <div id="status" role="status"></div>
+    <button id="locate" hidden>Localizar no PDF</button>
+    <button id="read" hidden>Conferir texto extraído</button>
+    <div id="text" hidden aria-live="polite"><small>Leitura separada no visualizador do PDF</small><strong></strong></div>
+    <button id="report" hidden>Gerar e abrir relatório</button>
+  </aside>
+</main>
+<footer>
+  <p>Experimento com duas propostas fictícias visualmente idênticas. Sem upload, OCR ou uso de IA. Um alerta não comprova manipulação.</p>
+  <a href="./1.pdf" download="proposta-a.pdf">PDF 1</a> · <a href="./2.pdf" download="proposta-a-controle-visual.pdf">PDF 2</a> ·
+  <a href="https://github.com/rodrigoimmaginario/pdf-trust-inspector#instalacao">Instalar o servidor MCP</a> ·
+  <a href="https://github.com/rodrigoimmaginario/pdf-trust-inspector">Código</a> · <a href="./LICENSE.txt">MIT</a> · <a href="./PDFJS-LICENSE.txt">PDF.js</a>
+</footer>
+<dialog aria-label="Relatório da inspeção"><button id="done">Fechar relatório</button><iframe sandbox title="Relatório do inspetor"></iframe></dialog>
+</body></html>
